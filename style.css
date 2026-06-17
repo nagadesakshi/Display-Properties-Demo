@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333333;
+}
+
+.header-section,
+.content-section,
+.menu-item,
+.link-item,
+.card-one,
+.card-two,
+.card-three,
+.card-four {
+    padding: 20px;
+    margin: 10px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Block Elements */
+.header-section {
+    display: block;
+    background-color: #3498db;
+}
+
+.content-section {
+    display: block;
+    background-color: rgb(46, 204, 113);
+}
+
+/* Inline Elements */
+.menu-item {
+    display: inline;
+    background-color: rgba(231, 76, 60, 0.8);
+}
+
+.link-item {
+    display: inline;
+    background-color: hsl(280, 70%, 50%);
+}
+
+/* Inline-Block Elements */
+.card-one {
+    display: inline-block;
+    width: 180px;
+    background-color: orange;
+}
+
+.card-two {
+    display: inline-block;
+    width: 180px;
+    background-color: #9b59b6;
+}
+
+.card-three {
+    display: inline-block;
+    width: 180px;
+    background-color: rgb(241, 196, 15);
+}
+
+.card-four {
+    display: inline-block;
+    width: 180px;
+    background-color: hsl(180, 70%, 40%);
+}
